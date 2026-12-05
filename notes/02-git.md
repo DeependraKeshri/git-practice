@@ -13,3 +13,13 @@
 | git remote set-url origin URL | Changes the remote URL |
 | git remote -v | Displays remote connections |
 | ls -la | Lists files, including hidden files |
+
+## Creating Commits
+
+| Command | Explanation |
+|---|---|
+| git add README.md | Adds README to staging area |
+| git add . | Stages all changes in current directory |
+| git diff | Displays unstaged changes |
+| git commit -m "message" | Saves staged changes as a commit |
+| git log --oneline --graph | Displays commit history graphically |
